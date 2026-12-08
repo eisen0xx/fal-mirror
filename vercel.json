@@ -1,0 +1,50 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/models",
+      "destination": "/explore"
+    },
+    {
+      "source": "/relay-e",
+      "destination": "/api/relay-e"
+    },
+    {
+      "source": "/_next/image",
+      "destination": "/api/img"
+    },
+    {
+      "source": "/:path*/llms.txt",
+      "destination": "/api/llms"
+    },
+    {
+      "source": "/docs/_mintlify/assistant/:path*",
+      "destination": "/api/mintlify-stub"
+    },
+    {
+      "source": "/docs/_mintlify/api/:path*",
+      "destination": "/api/mintlify-stub"
+    },
+    {
+      "source": "/learn/_mintlify/assistant/:path*",
+      "destination": "/api/mintlify-stub"
+    },
+    {
+      "source": "/learn/_mintlify/api/:path*",
+      "destination": "/api/mintlify-stub"
+    },
+    {
+      "source": "/relay-eisencode/:path*",
+      "destination": "/api/relay-e"
+    },
+    {
+      "source": "/_vercel/insights/:path*",
+      "destination": "/api/relay-e"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "https://eisencode-site-ola2agzqw-alaeen1.vercel.app/api/:path*"
+    }
+  ]
+}
